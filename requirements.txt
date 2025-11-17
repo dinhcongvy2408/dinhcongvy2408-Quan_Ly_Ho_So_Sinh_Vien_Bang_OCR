@@ -1,0 +1,10 @@
+streamlit==1.38.0
+pytesseract==0.3.13
+Pillow==10.4.0
+pypdfium2==4.30.0
+typing-extensions==4.12.2
+numpy>=1.26.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+pandas>=2.1.0
+
